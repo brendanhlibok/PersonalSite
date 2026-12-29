@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WRIST Haptic Bracelet for VR | Brendan Hlibok</title>
+  <meta name="description" content="WRIST: a haptic wristband with squeeze and vibration feedback for virtual reality. Senior capstone project, Rice University.">
+  <link rel="canonical" href="https://brendanhlibok.com/wrist">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="WRIST Haptic Bracelet for VR | Brendan Hlibok">
+  <meta property="og:description" content="WRIST: a haptic wristband with squeeze and vibration feedback for virtual reality. Senior capstone project, Rice University.">
+  <meta property="og:url" content="https://brendanhlibok.com/wrist">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+
+  <nav class="topnav">
+    <a class="home-link" href="index.html">Home</a>
+    <a class="next" href="hapticbelt.html">Next: Haptic Belt</a>
+  </nav>
+
+  <header class="title">
+    <h1>WRIST: Wearable Radial Interface<br> for Sensory Technology</h1>
+    <p>Senior Capstone Project, Rice University</p>
+  </header>
+  <a class="video main" href="https://www.youtube.com/watch?v=1WqzHwRWoR0" data-video="1WqzHwRWoR0" aria-label="Play video: WRIST overview">
+          <img src="https://i.ytimg.com/vi/1WqzHwRWoR0/sddefault.jpg" alt="">
+          <svg class="play" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.3 2.3 4.8 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.9 2.5 5.4 5.4 6.2C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.7 4.6-3.2 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+        </a>
+  <p class="lead">Haptic wristband with squeeze and tactile feedback to enhance sensory immersion and engagement in virtual environments.</p>
+  <div class="facts">
+    <p><strong>Collaboration:</strong> 3 Mechanical Engineers, 3 Electrical Engineers, and 3 Faculty Mentors</p>
+    <p><strong>My Contributions:</strong> Flexible band design, motor housing design, squeeze mechanism design, virtual game development and integration, spool manufacturing, electrical component organization, motor control</p>
+    <p><strong>Tools Used:</strong> SolidWorks, EAGLE, Lathe, 3D Printer, Unity, C#, Electrical and Mechanical hand tools</p>
+    <div><strong>Awards:</strong>
+      <ul>
+        <li>First place Student Project at International Symposium on Circuits and Systems 2025</li>
+        <li>Work-in-Progress Publication and Demo at World Haptics Conference 2025</li>
+      </ul>
+    </div>
+  </div>
+  <p class="press">Go to <a href="https://news.rice.edu/news/2025/rice-students-win-top-prize-global-design-contest-cutting-edge-haptic-wristband" target="_blank" rel="noopener">Article: <em>Rice students win top prize in global design contest with cutting-edge haptic wristband</em></a></p>
+
+  <section class="section">
+    <h2>Wristband Design</h2>
+    <p class="sub">Mechanical design using SolidWorks and Onshape<br>Electrical design using EAGLE<br>Spools machined with a Lathe</p>
+    <div class="cols">
+      <figure>
+        <svg class="diagram" viewBox="250 1145 535 560" role="img" aria-label="Exploded view of the wristband with labels: housing cover, central PCB, DC motor, spool, vibrotactor PCB, linear resonant actuator, vibrotactor">
+          <image href="images/wrist-exploded.png" x="290" y="1149" width="426" height="551" preserveAspectRatio="xMidYMid slice"/>
+          <path d="M317 1308H423"/><text x="278" y="1303">Housing Cover</text>
+          <path d="M611 1271H752"/><text x="697" y="1264">Central PCB</text>
+          <path d="M579 1391H754"/><text x="701" y="1383">DC Motor</text>
+          <path d="M659 1440H739"/><text x="711" y="1433">Spool</text>
+          <path d="M281 1445H422V1488"/><text x="254" y="1433">Vibrotactor PCB</text>
+          <path d="M319 1604H442V1521"/><text x="262" y="1597">Linear Resonant Actuator</text>
+          <path d="M687 1542H701V1611H689M701 1577H738"/><text x="714" y="1568">Vibrotactor</text>
+        </svg>
+        <figcaption>Exploded View</figcaption>
+      </figure>
+      <div class="stack">
+        <figure><img src="images/wrist-flex-band.png" alt="CAD render of the flexible band"><figcaption>Flex Band (TPU)</figcaption></figure>
+        <figure><img src="images/wrist-band-wiring.png" alt="Opened band showing the five modules and the wires between them"><figcaption>Wire Routing throughout Band</figcaption></figure>
+      </div>
+      <figure><img src="images/wrist-prototype.jpg" alt="Assembled prototype held in a hand"><figcaption>Final Prototype</figcaption></figure>
+      <figure class="stack">
+        <!-- photo is portrait, so it is turned on its side here -->
+        <div><svg class="diagram" viewBox="0 0 560 232" role="img" aria-label="Prototype worn on a forearm without its cover"><image href="images/wrist-on-user.png" width="232" height="560" preserveAspectRatio="xMidYMid slice" transform="translate(560 0) rotate(90)"/></svg>
+        <figcaption>Final Prototype on User (No Cover)</figcaption></div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Haptic Feedback Mechanisms</h2>
+    <div class="cols">
+      <div>
+        <h3 class="center">Real-time Wrist Squeeze</h3>
+        <p class="note">10N Radial Force with 10Hz Response time*</p><br>
+        <a class="video" href="https://www.youtube.com/watch?v=1WqzHwRWoR0&amp;t=43" data-video="1WqzHwRWoR0" data-start="43" aria-label="Play video: squeeze demonstration">
+          <img src="https://i.ytimg.com/vi/1WqzHwRWoR0/sddefault.jpg" alt="">
+          <svg class="play" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.3 2.3 4.8 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.9 2.5 5.4 5.4 6.2C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.7 4.6-3.2 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+        </a>
+        <p class="caption">Squeeze Demonstration</p>
+      </div>
+      <div>
+        <h3 class="center">Radial Vibration</h3>
+        <p class="note">Individually Addressable, Real-Time Vibration</p><br>
+        <a class="video" href="https://www.youtube.com/watch?v=1WqzHwRWoR0&amp;t=55" data-video="1WqzHwRWoR0" data-start="55" aria-label="Play video: vibration demonstration">
+          <img src="https://i.ytimg.com/vi/1WqzHwRWoR0/sddefault.jpg" alt="">
+          <svg class="play" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.3 2.3 4.8 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.9 2.5 5.4 5.4 6.2C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.7 4.6-3.2 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+        </a>
+        <p class="caption">Vibration Demonstration</p>
+      </div>
+
+      <div>
+        <p class="label">Mechanism:</p>
+        <div class="mechanism">
+          <figure><img src="images/wrist-mechanism.png" alt="Diagram of a cord running from a double uptake spool around the arm through the vibrotactor modules"><figcaption>Cord applies pressure to each module casing</figcaption></figure>
+          <figure><img src="images/wrist-cord-routing.png" alt="CAD view of the spool and dowel pins"><figcaption>Cord is routed to the spool via dowel pins in the main housing</figcaption></figure>
+        </div>
+      </div>
+      <svg class="diagram" viewBox="800 2725 435 262" role="img" aria-label="Bracelet from the front with a vibrotactor housing labelled">
+        <image href="images/wrist-ring.png" x="957" y="2731" width="235" height="252" preserveAspectRatio="xMidYMid slice"/>
+        <path d="M902 2847H964"/><text x="844" y="2839">Vibrotactor</text><text x="844" y="2855">Housing</text>
+      </svg>
+
+      <div>
+        <h3 class="center">Testing &amp; Validation</h3><br>
+        <a class="video" href="https://www.youtube.com/watch?v=JnzhHJ65OMo" data-video="JnzhHJ65OMo" aria-label="Play video: force testing">
+          <img src="https://i.ytimg.com/vi/JnzhHJ65OMo/sddefault.jpg" alt="">
+          <svg class="play" viewBox="0 0 68 48" aria-hidden="true"><path d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8.1 34 0 34 0S12.2.1 6.9 1.6C4 2.3 2.3 4.8 1.5 7.7.1 13 0 24 0 24s.1 11 1.5 16.3c.8 2.9 2.5 5.4 5.4 6.2C12.2 47.9 34 48 34 48s21.8-.1 27.1-1.6c2.9-.7 4.6-3.2 5.4-6.1C67.9 35 68 24 68 24s-.1-11-1.5-16.3z"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+        </a>
+        <p class="caption">Force data taken on wrist model with embedded<br>6-axis force sensor and silicone wrap</p>
+      </div>
+      <div>
+        <p class="label">Tactor Modules:</p>
+        <svg class="diagram" viewBox="870 3052 415 240" role="img" aria-label="Band modules with the vibrotactor PCB and linear resonant actuator labelled">
+          <image href="images/wrist-band-wiring.png" x="890" y="3100" width="377" height="134" preserveAspectRatio="xMidYMid slice"/>
+          <line x1="1014" y1="3089" x2="1068" y2="3140"/><text x="979" y="3070">Vibrotactor</text><text x="979" y="3086">PCB</text>
+          <line x1="1043" y1="3250" x2="1079" y2="3160"/><text x="1001" y="3270">Linear Resonant</text><text x="1001" y="3286">Actuator</text>
+        </svg>
+      </div>
+
+      <div>
+        <h3 class="center">Results</h3><br>
+        <svg class="diagram" viewBox="230 3489 506 169" role="img" aria-label="Squeeze force over time: 0 to 10 N in 0.1 s, maximum about 14.5 N">
+          <image href="images/wrist-force-plot.png" x="230" y="3489" width="506" height="169" preserveAspectRatio="xMidYMid slice"/>
+          <rect class="red" x="346.5" y="3559.5" width="20" height="75"/>
+          <text class="redtext" x="312" y="3556" style="font-size:7px">0-10N in 0.1s</text>
+          <text class="redtext" x="421" y="3524" style="font-size:5px">Max Force ~14.5N</text>
+        </svg>
+        <p class="caption">10N Radial Force with 10Hz Response time*</p>
+        <p class="note">*According to existing studies, 10N is the highest comfortable<br>radial squeeze force experienced by people.</p>
+      </div>
+      <div>
+        <p class="label">Module Diagram:</p>
+        <svg class="diagram" viewBox="825 3385 448 285" role="img" aria-label="Diagram of five vibration modules linked by I2C data, clock and power lines">
+          <image href="images/module-wiring.png" x="830" y="3421" width="438" height="186" preserveAspectRatio="xMidYMid slice"/>
+          <image href="images/module-pcb.png" x="845" y="3466" width="63" height="96" preserveAspectRatio="xMidYMid meet"/>
+          <image href="images/module-pcb.png" x="934" y="3466" width="63" height="96" preserveAspectRatio="xMidYMid meet"/>
+          <image href="images/module-pcb.png" x="1018" y="3466" width="63" height="96" preserveAspectRatio="xMidYMid meet"/>
+          <image href="images/module-pcb.png" x="1100" y="3466" width="63" height="96" preserveAspectRatio="xMidYMid meet"/>
+          <image href="images/module-pcb.png" x="1189" y="3466" width="63" height="96" preserveAspectRatio="xMidYMid meet"/>
+          <line x1="1093" y1="3433" x2="1062" y2="3493"/><text x="1066" y="3403">Vibrotactor</text><text x="1066" y="3419">PCB</text>
+          <line x1="1039" y1="3618" x2="1050" y2="3509"/><text x="1001" y="3645">Linear Resonant</text><text x="1001" y="3661">Actuator</text>
+        </svg>
+        <figure><img src="images/module-exploded.png" alt="Exploded CAD view of one tactor module" style="width:306px;margin:24px auto 0"><figcaption>Tactor Module Exploded View</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>VR Game Development and Integration</h2>
+    <div class="block" style="margin-top:36px;margin-bottom:0"><h3 style="margin:0">Two Interactive Environments</h3><p class="note" style="font-size:13px">Game Developed from Scratch in Unity (C#)</p></div>
+    <div class="cols">
+      <div>
+        <h3 class="center">Archery Range</h3>
+        <figure><img src="images/vr-archery.png" alt="VR archery range with a bow and three targets" style="width:398px;margin:8px auto 0"><figcaption>Interactive bow and arrow with targets</figcaption></figure>
+        <div class="exchange">
+          <h4>Action</h4><span></span><h4>Feedback</h4>
+          <p>User pulls back bowstring</p><img class="arrow" src="images/arrow.png" alt="leads to"><p>Wrist squeezed proportional to distance string is pulled back</p>
+          <p>User shoots arrow</p><img class="arrow" src="images/arrow.png" alt="leads to"><p>Short vibration on all 5 tactors</p>
+        </div>
+      </div>
+      <div>
+        <h3 class="center">Command Room</h3>
+        <figure><img src="images/vr-command-room.png" alt="VR command room with large push buttons" style="width:398px;margin:8px auto 0"><figcaption>Various buttons and knobs tied to different feedback patterns and combinations</figcaption></figure>
+        <div class="exchange">
+          <h4>Action</h4><span></span><h4>Feedback</h4>
+          <p>User Presses Button</p><img class="arrow" src="images/arrow.png" alt="leads to"><p>Custom squeeze and vibration feedback</p>
+          <p>User Turns Knob</p><img class="arrow" src="images/arrow.png" alt="leads to"><p>Custom squeeze and vibration feedback</p>
+        </div>
+      </div>
+    </div>
+    <figure class="demo"><img src="images/demo-conference.jpg" alt="Conference attendee wearing a VR headset and trying the wristband" style="width:100%;aspect-ratio:4/3;object-fit:cover"><figcaption>Demo Participant at World Haptics Conference 2025</figcaption></figure>
+
+    <div class="block"><h3 style="font-size:28px">Unity-Device Integration</h3>
+      <img src="images/unity-architecture.png" alt="System architecture: game engine and control software on a PC drive the WRIST microcontroller, vibrotactors and squeeze motor, plus the VR system" style="margin:0 auto;width:509px"><p class="caption">System architecture</p></div>
+
+    <div class="block"><h3 style="margin:0">Haptic Feedback Process</h3></div>
+    <div class="process">
+      <div><h4>Event</h4>Trigger action</div><img class="arrow" src="images/arrow.png" alt="leads to">
+      <div><h4>Serial Command</h4>Serial command sent to wristband central control</div><img class="arrow" src="images/arrow.png" alt="leads to">
+      <div><h4>Feedback</h4>Haptic motors commanded to specific vibration or force</div>
+    </div>
+
+    <div class="block"><h3>Motor Control Loop</h3>
+      <img src="images/motor-control-loop.png" alt="Loop: microcontroller sends PWM to the H-bridge motor driver, which drives the DC motor; encoder pulses return to the microcontroller"><p class="caption big">Motor encoder feedback loop uses<br>encoder data to control force</p></div>
+  </section>
+</main>
+<script src="main.js"></script>
+</body>
+</html>

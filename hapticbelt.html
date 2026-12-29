@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haptic Belt and Pressure-sensing Insole | Brendan Hlibok</title>
+  <meta name="description" content="Haptic belt and pressure-sensing insole giving foot force feedback to lower-limb prosthesis users. MAHI Lab, Rice University.">
+  <link rel="canonical" href="https://brendanhlibok.com/hapticbelt">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haptic Belt and Pressure-sensing Insole | Brendan Hlibok">
+  <meta property="og:description" content="Haptic belt and pressure-sensing insole giving foot force feedback to lower-limb prosthesis users. MAHI Lab, Rice University.">
+  <meta property="og:url" content="https://brendanhlibok.com/hapticbelt">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+
+  <nav class="topnav">
+    <a class="home-link" href="index.html">Home</a>
+    <a class="next" href="wrist.html">Next: Haptic Bracelet for VR</a>
+  </nav>
+
+  <header class="title">
+    <h1>Haptic Belt and Pressure-sensing Insole</h1>
+    <p>with the MAHI Lab at Rice University</p>
+  </header>
+  <div class="row hero">
+    <img class="device" src="images/belt-device.jpg" alt="Full device laid out: vibrotactile belt, electronics enclosure and insole connected by cables">
+    <img class="walker" src="images/belt-walker.png" alt="Person walking while wearing the belt and insole">
+  </div>
+  <p class="lead">Integrated haptic belt and pressure-sensing insole to provide foot force feedback for lower-limb prosthesis users to research potential effects on gait and balance.</p>
+  <div class="facts">
+    <p><strong>Collaboration:</strong> Team of 1 PhD student, 1 Post-doc, and 2 Undergraduate Mechanical Engineers</p>
+    <p><strong>My Contributions:</strong> Foot center of pressure haptic motor control loop, force data collection circuit design, electrical connections design, PCB design, electronics enclosure design, waistband fabrication, test bench fabrication</p>
+    <p><strong>Tools Used:</strong> Arduino (C++), SolidWorks, KiCAD, 3D Printer, Hand Tools, Electrical Prototyping Tools</p>
+  </div>
+
+  <section class="section">
+    <h2>Device Components</h2>
+    <p class="sub">Designed in SolidWorks and 3D printed</p>
+    <div class="components">
+      <div>
+        <h3>Pressure Sensing Insole</h3>
+        <img src="images/belt-insole.jpg" alt="Insole with eight round force sensors and wiring">
+        <div class="details">Details:<ul><li>8 FSRs to gather force data</li><li>Printed with TPU</li></ul></div>
+      </div>
+      <div>
+        <h3>Electronics Enclosure</h3>
+        <img src="images/belt-enclosure.jpg" alt="Gray 3D printed electronics box with ethernet cables attached">
+        <div class="details">Details:<ul><li>4 water tight ethernet ports</li><li>Printed with PLA</li></ul></div>
+      </div>
+      <div>
+        <h3>Vibrotactile Belt</h3>
+        <img src="images/belt-motors.jpg" alt="Flexible belt strip carrying eight vibration motors">
+        <div class="details">Details:<ul><li>8 Vibrotactile Motors</li><li>Printed with TPU</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Center of Pressure Haptic Control Loop</h2>
+    <ol class="steps">
+      <li>
+        <p>The user takes a step, force data gathered via 8 FSR array on Insole</p>
+        <div class="visual">
+          <img class="insole" src="images/belt-insole-closeup.jpg" alt="Close-up of the eight-sensor insole">
+          <img class="chart" src="images/chart-force.png" alt="Walking force measurement chart: eight force signals are collected via microcontroller and collated">
+        </div>
+      </li>
+      <li>
+        <p>Force data is filtered and center-of-pressure location is calculated based on spatial force weighting</p>
+        <div class="visual">
+          <img class="chart" src="images/chart-cop.png" alt="Walking center of pressure chart: force readings are spatially weighted and converted into a CoP estimate">
+        </div>
+      </li>
+      <li>
+        <p>Haptic output applied by commanding vibrotactile motor corresponding to center of pressure</p>
+        <div class="visual">
+          <img class="chart" src="images/chart-vibration.png" alt="Walking vibration mapping chart: center of pressure mapped to the eight belt motors">
+          <!-- photo is landscape, so it is turned on its side here -->
+          <svg class="strip" viewBox="0 0 41 231" role="img" aria-label="Belt motor strip"><image href="images/belt-motor-strip.jpg" width="231" height="41" preserveAspectRatio="xMidYMid slice" transform="translate(0 231) rotate(-90)"/></svg>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section">
+    <h2>Circuit Schematic and PCB</h2>
+    <p class="sub big">Designed in KiCAD</p>
+    <div class="row boards">
+      <img src="images/schematic.png" alt="KiCAD circuit schematic">
+      <img src="images/arduino-shield.jpg" alt="Hand-wired prototype board on an Arduino">
+    </div>
+    <p class="caption big">Pull-up resistor circuit schematic, used to collect data from 8 FSRs with Arduino Digital input pins</p>
+    <img class="pcb" src="images/pcb-layout.png" alt="KiCAD PCB layout">
+    <div class="row pcbs">
+      <img src="images/pcb-resistors.jpg" alt="Finished PCB with a row of resistors">
+      <img class="rounded" src="images/pcb-led.jpg" alt="Finished PCB with a red LED">
+    </div>
+    <p class="caption big">Circuit PCB developed for quicker fabrication and size reduction</p>
+  </section>
+
+  <section class="section">
+    <h2>Durability Testing</h2>
+    <p class="sub durability-intro">To test device robustness for long-term studies, I designed and built an<br> autonomous test bench to simulate a month's worth of human steps<br> (about 100,000) through cyclic loading.</p>
+    <div class="durability">
+      <div>
+        <strong>Features</strong>
+        <ul>
+          <li>Adjustable weight loading</li>
+          <li>Power circuit connected to an electromagnet</li>
+          <li>Sensor failure detection program to track the number of cycles before error and stop the system to allow for autonomous testing.</li>
+        </ul>
+        <p class="results"><strong>Results:</strong><br>Testing was completed by Dr. Joshua Fleck (PhD student at the time) and insole maintained functionality after 100,000 cycles.</p>
+      </div>
+      <img src="images/test-bench.jpg" alt="Test bench with an aluminum frame, weight plates and an electromagnet">
+    </div>
+  </section>
+</main>
+</body>
+</html>
